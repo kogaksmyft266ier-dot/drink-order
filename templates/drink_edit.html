@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ドリンク追加</title>
+</head>
+<body>
+
+<h2>ドリンク追加</h2>
+
+<form method="post" enctype="multipart/form-data">
+名前：<br>
+<input type="text" name="name" required><br><br>
+
+容量：<br>
+<input type="text" name="volume" required><br><br>
+
+ジャンル：<br>
+<select name="category">
+<option>ラテ</option>
+<option>紅茶</option>
+<option>コーヒー</option>
+<option>その他</option>
+</select><br><br>
+
+画像：<br>
+<input type="file" name="image"><br><br>
+
+<button type="submit">追加</button>
+</form>
+
+</body>
+</html>

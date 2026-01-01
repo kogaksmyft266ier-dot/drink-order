@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ドリンク注文</title>
+</head>
+<body>
+
+<h2>ドリンク注文</h2>
+
+<form method="post">
+名前：<br>
+<input type="text" name="name" required><br><br>
+
+{% for category in ["ラテ", "紅茶", "コーヒー", "その他"] %}
+<h3>{{ category }}</h3>
+{% for d in drinks if d.category == category %}
+<label>
+<input type="radio" name="drink_id" value="{{ d.id }}" required>
+{{ d.name }}（{{ d.volume }}）
+</label><br>
+{% endfor %}
+{% endfor %}
+
+<br>
+<button type="submit">注文する</button>
+</form>
+
+</body>
+</html>
